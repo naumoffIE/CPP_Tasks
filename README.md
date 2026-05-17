@@ -65,4 +65,4 @@ findElements(
 
 Третье задание реализовано отдельно с использованием **Qt Creator** и находится в отдельном репозитории:
 
-:contentReference[oaicite:0]{index=0}
+[GitHub/naumoffIE/Simple-Phonebook-Application](https://github.com/naumoffIE/Simple-Phonebook-Application)
