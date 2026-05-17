@@ -9,7 +9,7 @@ endif()
 
 project ("CPP_Tasks")
 
-add_executable (CPP_Tasks "task1.cpp" "task1.h" "task3.cpp" "task2.h" "task3.h" "main.cpp" "src/contactdialog.cpp" "src/contactdialog.h" "src/database.cpp" "src/database.h" "src/main.cpp" "src/mainwindow.cpp" "src/mainwindow.h")
+add_executable (CPP_Tasks "task1.cpp" "task1.h" "task2.cpp" "task2.h"  "main.cpp" )
 
 if (CMAKE_VERSION VERSION_GREATER 3.12)
   set_property(TARGET CPP_Tasks PROPERTY CXX_STANDARD 20)
